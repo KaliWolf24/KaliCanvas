@@ -1,0 +1,14 @@
+{
+  "name": "kalicanvas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "KaliCanvas static site",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "check": "node scripts/check.js",
+    "preview": "node scripts/preview.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
