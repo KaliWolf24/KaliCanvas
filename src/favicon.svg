@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KaliCanvas">
+  <rect width="64" height="64" rx="14" fill="#07060d"/>
+  <rect x="2.25" y="2.25" width="59.5" height="59.5" rx="12" fill="none" stroke="#d6ff4a" stroke-width="2.5"/>
+  <path d="M14 46c7-20 13-20 18-7 3.2 8.2 7.2 8.4 16-16" fill="none" stroke="#67f3ff" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="48" cy="22.2" r="3.3" fill="#ff4ad8"/>
+</svg>

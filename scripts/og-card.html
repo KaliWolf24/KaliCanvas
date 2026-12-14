@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face {
+    font-family: Syne;
+    src: url("../src/fonts/syne-latin-wght-normal.woff2") format("woff2");
+    font-weight: 400 800;
+    font-style: normal;
+  }
+  @font-face {
+    font-family: Outfit;
+    src: url("../src/fonts/outfit-latin-wght-normal.woff2") format("woff2");
+    font-weight: 300 800;
+    font-style: normal;
+  }
+  html, body {
+    margin: 0;
+    width: 1200px;
+    height: 630px;
+    overflow: hidden;
+    background: #07060d;
+    color: #f6f3ff;
+    font-family: Outfit, sans-serif;
+  }
+  .card {
+    box-sizing: border-box;
+    width: 1200px;
+    height: 630px;
+    padding: 64px 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:
+      radial-gradient(700px 420px at 100% 0%, rgba(155, 92, 255, 0.45), transparent 55%),
+      radial-gradient(540px 360px at 0% 100%, rgba(103, 243, 255, 0.18), transparent 50%),
+      #07060d;
+    border: 10px solid #07060d;
+    outline: 2px solid rgba(214, 255, 74, 0.8);
+    outline-offset: -28px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    font-family: Syne, sans-serif;
+    font-weight: 750;
+    font-size: 42px;
+    letter-spacing: -0.05em;
+  }
+  h1 {
+    margin: 0;
+    max-width: 920px;
+    font-family: Syne, sans-serif;
+    font-weight: 760;
+    font-size: 84px;
+    line-height: 0.95;
+    letter-spacing: -0.045em;
+  }
+  .foot {
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+    color: #d6ff4a;
+    font-size: 28px;
+    font-weight: 650;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">
+      <svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="14" fill="#07060d"/>
+        <rect x="2.25" y="2.25" width="59.5" height="59.5" rx="12" fill="none" stroke="#d6ff4a" stroke-width="2.5"/>
+        <path d="M14 46c7-20 13-20 18-7 3.2 8.2 7.2 8.4 16-16" fill="none" stroke="#67f3ff" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="48" cy="22.2" r="3.3" fill="#ff4ad8"/>
+      </svg>
+      KaliCanvas
+    </div>
+    <h1>AI art and video, paid straight to the maker.</h1>
+    <div class="foot">
+      <span>Safe for work</span>
+      <span>You pay the creator directly</span>
+    </div>
+  </div>
+</body>
+</html>
